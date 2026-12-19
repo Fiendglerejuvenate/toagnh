@@ -1,0 +1,2 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+{'passed': 315, 'failed': 34, 'ignored': 2} [{'verdict': 'FAILED', 'passed': 315, 'failed': 34, 'ignored': 2}]

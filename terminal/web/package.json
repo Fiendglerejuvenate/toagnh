@@ -1,0 +1,24 @@
+{
+  "name": "athena-terminal-web",
+  "private": true,
+  "license": "MIT",
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "test": "vitest run",
+    "e2e": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "jsdom": "^31.3.0",
+    "typescript": "^7.1.2",
+    "vite": "~8.4.4",
+    "vitest": "^5.1.2"
+  },
+  "dependencies": {
+    "dockview-core": "^8.11.1",
+    "lightweight-charts": "^5.4.0"
+  }
+}

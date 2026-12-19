@@ -1,0 +1,2 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+{'passed': 407, 'failed': 7, 'ignored': 2} [{'verdict': 'FAILED', 'passed': 407, 'failed': 7, 'ignored': 2}]
